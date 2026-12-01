@@ -1,0 +1,6 @@
+# Binaries
+/filecrypt
+*.test
+
+# Test artifacts
+*.fc
